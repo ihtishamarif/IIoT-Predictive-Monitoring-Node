@@ -1,0 +1,13 @@
+# MQTT subscriber + InfluxDB writer
+paho-mqtt==2.1.0
+influxdb-client==1.44.0
+
+# Anomaly detection / feature engineering
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.5.0
+pandas==2.2.2
+joblib==1.4.2
+
+# Utilities
+python-dotenv==1.0.1
