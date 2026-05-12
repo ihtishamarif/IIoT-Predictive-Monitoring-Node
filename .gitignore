@@ -1,0 +1,48 @@
+# ── Secrets / credentials ─────────────────────────────────────────────────────
+.env
+*.pem
+*.key
+secrets/
+
+# ── PlatformIO ────────────────────────────────────────────────────────────────
+firmware/.pio/
+firmware/.vscode/
+firmware/cmake-build-*/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── ROS 2 workspace build artifacts ───────────────────────────────────────────
+backend/ros2_ws/build/
+backend/ros2_ws/install/
+backend/ros2_ws/log/
+
+# ── ML model artefacts (large binaries — store with DVC or Git LFS if needed) -
+backend/models/*.joblib
+backend/models/*.pkl
+
+# ── Docker volumes / local data ───────────────────────────────────────────────
+docker/influxdb_data/
+docker/grafana_data/
+docker/mosquitto/data/
+docker/mosquitto/log/
+
+# ── OS / editor cruft ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
